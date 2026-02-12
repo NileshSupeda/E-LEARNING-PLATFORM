@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Login | E-Learning</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background-color: #f5f7fa;
+            color: #333;
+        }
+
+        /* LOGIN FORM */
+        .login-container {
+            max-width: 400px;
+            margin: 100px auto;
+            padding: 25px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .login-container h2 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #1abc9c;
+        }
+
+        .login-container label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: 500;
+        }
+
+        .login-container input[type="text"],
+        .login-container input[type="password"] {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+        }
+
+        .login-container button {
+            width: 100%;
+            padding: 12px;
+            background: #1abc9c;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        .login-container button:hover {
+            background: #16a085;
+        }
+
+        .role-selection {
+            margin-bottom: 15px;
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+        }
+
+        .role-selection span {
+            font-weight: 600;
+            font-size: 1em;
+            color: #1abc9c;
+            padding: 8px 15px;
+            border: 1px solid #1abc9c;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background 0.2s, color 0.2s;
+        }
+
+        .role-selection .active {
+            background: #1abc9c;
+            color: #fff;
+        }
+
+        .signup-link {
+            text-align: center;
+            margin-top: 15px;
+            font-size: 14px;
+        }
+
+        .signup-link a {
+            color: #1abc9c;
+            text-decoration: none;
+            font-weight: 500;
+        }
+    </style>
+</head>
+<body>
+
+<div class="login-container">
+
+    <!-- Role Selection -->
+    <div class="role-selection">
+        <span class="active">Student</span>
+        <span>Faculty</span>
+    </div>
+
+    <h2>Login</h2>
+
+    <!-- Login Form -->
+    <form action="login_success.html">
+        <label for="username">Username</label>
+        <input type="text" id="username" placeholder="Enter username" required>
+
+        <label for="password">Password</label>
+        <input type="password" id="password" placeholder="Enter password" required>
+
+        <button type="submit">Login</button>
+    </form>
+
+    <div class="signup-link">
+        Don’t have an account? <a href="SignUp.html">Sign Up</a>
+    </div>
+
+</div>
+
+<script>
+    // Toggle active role (Student / Faculty)
+    const roleSpans = document.querySelectorAll('.role-selection span');
+    roleSpans.forEach(span => {
+        span.addEventListener('click', function () {
+            roleSpans.forEach(s => s.classList.remove('active'));
+            this.classList.add('active');
+        });
+    });
+</script>
+
+</body>
+</html>

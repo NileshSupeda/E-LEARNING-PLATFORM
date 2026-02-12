@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Courses | E-Learning</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background-color: #f5f7fa;
+            color: #333;
+        }
+
+        /* NAVBAR */
+        header {
+            background: #2c3e50;
+            padding: 15px 50px;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav h1 {
+            color: #fff;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+        }
+
+        nav ul li a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        nav ul li a:hover {
+            color: #1abc9c;
+        }
+
+        /* PAGE HEADER */
+        .page-header {
+            background: linear-gradient(to right, #1abc9c, #16a085);
+            color: white;
+            padding: 60px 50px;
+            text-align: center;
+        }
+
+        .page-header h2 {
+            font-size: 36px;
+            margin-bottom: 10px;
+        }
+
+        /* COURSES */
+        section {
+            padding: 60px 50px;
+        }
+
+        .courses-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .course-card {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+
+        .course-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .course-card h3 {
+            margin-bottom: 10px;
+        }
+
+        .course-card p {
+            font-size: 14px;
+            margin-bottom: 15px;
+        }
+
+        .course-card button {
+            padding: 8px 15px;
+            background: #1abc9c;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .course-card button:hover {
+            background: #16a085;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header>
+    <nav>
+        <h1>E-Learning</h1>
+        <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="courses.html">Courses</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Contact</a></li>
+            <li><a href="login.html">Login</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- PAGE HEADER -->
+<div class="page-header">
+    <h2>Our Courses</h2>
+    <p>Choose a course and start learning today</p>
+</div>
+
+<!-- COURSES LIST -->
+<section>
+    <div class="courses-container">
+
+        <div class="course-card">
+            <h3>Web Development</h3>
+            <p>Learn HTML, CSS, JavaScript, and build real websites.</p>
+            <button onclick="location.href='web-development.html'">View Course</button>
+        </div>
+
+        <div class="course-card">
+            <h3>Python Programming</h3>
+            <p>Master Python from basics to advanced concepts.</p>
+            <button onclick="location.href='Python Programming.html'">View Course</button>
+        </div>
+
+        <div class="course-card">
+            <h3>Data Science</h3>
+            <p>Learn data analysis, visualization, and machine learning.</p>
+            <button onclick="location.href='Data Science.html'">View Course</button>
+        </div>
+
+        <div class="course-card">
+            <h3>UI / UX Design</h3>
+            <p>Design beautiful and user-friendly interfaces.</p>
+            <button onclick="location.href='UI / UX Design.html'">View Course</button>
+        </div>
+
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2025 E-Learning Platform | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>

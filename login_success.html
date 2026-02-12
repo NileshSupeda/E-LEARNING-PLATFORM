@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard | E-Learning</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: #f5f7fa;
+        }
+
+        header {
+            background: #2c3e50;
+            padding: 15px 50px;
+            color: white;
+        }
+
+        .dashboard {
+            max-width: 900px;
+            margin: 60px auto;
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .dashboard h2 {
+            color: #1abc9c;
+            margin-bottom: 15px;
+        }
+
+        .dashboard p {
+            margin-bottom: 25px;
+            line-height: 1.6;
+        }
+
+        .actions {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .actions button {
+            padding: 12px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            background: #1abc9c;
+            color: white;
+            font-size: 15px;
+        }
+
+        .actions button:hover {
+            background: #16a085;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>E-Learning Dashboard</h1>
+</header>
+
+<div class="dashboard">
+    <h2>Welcome Back! 🎉</h2>
+    <p>
+        You have successfully logged in to the E-Learning platform.
+        Start exploring courses and continue your learning journey.
+    </p>
+
+    <div class="actions">
+        <button onclick="location.href='courses.html'">View Courses</button>
+        <button onclick="location.href='home.html'">Go to Home</button>
+        <button onclick="location.href='login.html'">Logout</button>
+    </div>
+</div>
+
+</body>
+</html>
